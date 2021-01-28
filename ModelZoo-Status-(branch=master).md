@@ -1,12 +1,12 @@
-*Report generated at 2021-01-16T01:51:48Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([489231889](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/489231889)).*
+*Report generated at 2021-01-28T00:57:25Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([516532979](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/516532979)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1036-azure-x86_64-with-debian-buster-sid
+Platform | Linux-5.4.0-1032-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([8176578](https://github.com/chinhuang007/onnx-tensorflow/commit/81765783b9eaa051b47f628fe302419afb97f46d))
+onnx-tf | 1.7.0 ([50af65e](https://github.com/chinhuang007/onnx-tensorflow/commit/50af65e38a5b19d1c9f7920fe2413497892b2260))
 tensorflow | 2.3.1
 
 ## Summary
@@ -14,8 +14,8 @@ Value | Count
 ---- | -----
 Models | 38
 Total | 126
-:heavy_check_mark: Passed | 104
-:warning: Limitation | 15
+:heavy_check_mark: Passed | 105
+:warning: Limitation | 14
 :x: Failed | 7
 :heavy_minus_sign: Skipped | 0
 
@@ -26,7 +26,7 @@ text/machine_comprehension/bert-squad
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 256 / 256 (100%)', 'Max absolute difference: 8.283662', 'Max relative difference: 15.013146']
+:x: | 1. bertsquad-10 | 416M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', " ACTUAL: dtype('float32')", " DESIRED: dtype('int64')"]
 :x: | 2. bertsquad-8 | 416M | 5 | 8 | :ok: | :ok: | ValueError: Tried to convert 'input' to a tensor and failed. Error: None values not supported.
 
 ### 2. bidirectional_attention_flow
@@ -182,7 +182,7 @@ vision/classification/mobilenet
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:warning: | 1. mobilenetv2-7 | 13M | 6 | 10 | :ok: | :ok: | No test data provided in model zoo
+:heavy_check_mark: | 1. mobilenetv2-7 | 13M | 6 | 10 | :ok: | :ok: | :ok:
 
 ### 19. rcnn_ilsvrc13
 vision/classification/rcnn_ilsvrc13
