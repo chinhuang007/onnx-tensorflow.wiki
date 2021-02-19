@@ -1,4 +1,4 @@
-*Report generated at 2021-02-10T18:59:16Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([555427594](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/555427594)).*
+*Report generated at 2021-02-19T01:44:25Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([579908850](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/579908850)).*
 
 ## Environment
 Package | Version
@@ -6,7 +6,7 @@ Package | Version
 Platform | Linux-5.4.0-1039-azure-x86_64-with-debian-buster-sid
 Python | 3.6.12 (default, Nov 24 2020, 19:17:35)  [GCC 7.5.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([db09210](https://github.com/chinhuang007/onnx-tensorflow/commit/db092105ceebe076610a1b27c1fc1553978c17cd))
+onnx-tf | 1.7.0 ([c81dd82](https://github.com/chinhuang007/onnx-tensorflow/commit/c81dd828ab37f63bc82c165c6ee5754dc1472b40))
 tensorflow | 2.3.1
 
 ## Summary
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529669 / 3040000 (17.4%)', 'Max absolute difference: 0.99922323', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
