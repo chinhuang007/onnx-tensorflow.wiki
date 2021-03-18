@@ -1,12 +1,12 @@
-*Report generated at 2021-03-09T23:58:00Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([637406587](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/637406587)).*
+*Report generated at 2021-03-18T17:12:20Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([665076002](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/665076002)).*
 
 ## Environment
 Package | Version
 ---- | -----
-Platform | Linux-5.4.0-1040-azure-x86_64-with-debian-buster-sid
-Python | 3.6.13 (default, Feb 16 2021, 11:53:51)  [GCC 7.5.0]
+Platform | Linux-5.4.0-1040-azure-x86_64-with-debian-bullseye-sid
+Python | 3.6.13 (default, Feb 16 2021, 11:53:02)  [GCC 9.3.0]
 onnx | 1.7.0
-onnx-tf | 1.7.0 ([3c358ad](https://github.com/chinhuang007/onnx-tensorflow/commit/3c358adaa7b58f213ce5cc299be98c35e899c672))
+onnx-tf | 1.7.0 ([6685f45](https://github.com/chinhuang007/onnx-tensorflow/commit/6685f45f3fed37a7d8868c4ecabe8390e489a67c))
 tensorflow | 2.3.1
 
 ## Summary
@@ -58,7 +58,7 @@ text/machine_comprehension/t5
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
 :warning: | 1. t5-decoder-with-lm-head-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
-:warning: | 2. t5-encoder-12 | 620M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
+:warning: | 2. t5-encoder-12 | 418M | 6 | 12 | :ok: | :ok: | No test data provided in model zoo
 
 ### 6. age_gender
 vision/body_analysis/age_gender
@@ -271,7 +271,7 @@ vision/object_detection_segmentation/duc
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 526887 / 3040000 (17.3%)', 'Max absolute difference: 0.9994232', 'Max relative difference: 1.']
+:x: | 1. ResNet101-DUC-7 | 249M | 3 | 7 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', 'Mismatched elements: 529761 / 3040000 (17.4%)', 'Max absolute difference: 0.9990995', 'Max relative difference: 1.']
 
 ### 26. faster-rcnn
 vision/object_detection_segmentation/faster-rcnn
@@ -314,7 +314,7 @@ vision/object_detection_segmentation/ssd-mobilenetv1
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | FileNotFoundError: [Errno 2] No such file or directory: 'wiki/test_model_and_data/ssd_mobilenet_v1/test_data_set_1/input_0.pb'
+:x: | 1. ssd_mobilenet_v1_10 | 28M | 5 | 10 | :ok: | :ok: | ['Items are not equal:', ' ACTUAL: 4', ' DESIRED: 1']
 
 ### 32. tiny-yolov2
 vision/object_detection_segmentation/tiny-yolov2
