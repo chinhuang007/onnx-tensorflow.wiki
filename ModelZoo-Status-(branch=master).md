@@ -1,4 +1,4 @@
-*Report generated at 2021-10-08T02:11:54Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([1318274631](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/1318274631)).*
+*Report generated at 2021-10-14T20:20:34Z via [GitHub Actions](https://github.com/chinhuang007/onnx-tensorflow/actions) ([1342867898](https://github.com/chinhuang007/onnx-tensorflow/actions/runs/1342867898)).*
 
 ## Environment
 Package | Version
@@ -6,15 +6,15 @@ Package | Version
 Platform | Linux-5.8.0-1042-azure-x86_64-with-glibc2.2.5
 Python | 3.8.12 (default, Sep 13 2021, 08:28:12)  [GCC 9.3.0]
 onnx | 1.9.0
-onnx-tf | 1.9.0 ([4500476](https://github.com/chinhuang007/onnx-tensorflow/commit/450047637b6d5fe0f7ed01031238e476b09dc4e6))
+onnx-tf | 1.9.0 ([843cb4f](https://github.com/chinhuang007/onnx-tensorflow/commit/843cb4fd370e62dbe3449700173927773225aa87))
 tensorflow | 2.6.0
 
 ## Summary
 Value | Count
 ---- | -----
 Models | 39
-Total | 131
-:heavy_check_mark: Passed | 107
+Total | 133
+:heavy_check_mark: Passed | 109
 :warning: Limitation | 14
 :x: Failed | 10
 :heavy_minus_sign: Skipped | 0
@@ -56,7 +56,7 @@ text/machine_comprehension/roberta
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. roberta-base-11 | 476M | 6 | 11 | :ok: | :ok: | TypeError: Input 'y' of 'Equal' Op has type int64 that does not match type float64 of argument 'x'.
+:heavy_check_mark: | 1. roberta-base-11 | 476M | 6 | 11 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 2. roberta-sequence-classification-9 | 476M | 6 | 9 | :ok: | :ok: | :ok:
 
 ### 6. t5
@@ -236,6 +236,8 @@ Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF 
 :heavy_check_mark: | 4. shufflenet-8 | 5M | 3 | 6 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 5. shufflenet-9 | 5M | 3 | 9 | :ok: | :ok: | :ok:
 :heavy_check_mark: | 6. shufflenet-v2-10 | 9M | 6 | 10 | :ok: | :ok: | :ok:
+:x: | 7. shufflenet-v2-12-int8 | 2M | 7 | 12 | :ok: | ValueError: slice index 3 of dimension 0 out of bounds. for '{{node strided_slice_13}} = StridedSlice[Index=DT_INT32, T=DT_INT8, begin_mask=0, ellipsis_mask=0, end_mask=0, new_axis_mask=0, shrink_axis_mask=1](strided_slice_12, strided_slice_13/stack, strided_slice_13/stack_1, strided_slice_13/stack_2)' with input shapes: [3,3,3], [1], [1], [1] and with computed input tensors: input[1] = <3>, input[2] = <4>, input[3] = <1>. | :heavy_minus_sign:
+:heavy_check_mark: | 8. shufflenet-v2-12 | 9M | 7 | 12 | :ok: | :ok: | :ok:
 
 ### 23. squeezenet
 vision/classification/squeezenet
@@ -289,7 +291,7 @@ vision/object_detection_segmentation/faster-rcnn
 
 Status | Model | Size | IR | Opset | ONNX Checker | ONNX-TF Converted | ONNX-TF Ran
 ------ | ----- | ---- | -- | ----- | ------------ | ----------------- | -----------
-:x: | 1. FasterRCNN-10 | 160M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (80, 4), (77, 4) mismatch)', ' x: array([[ 588.1974  ,  206.06781 ,  743.93445 ,  259.08737 ],', '       [ 273.3301  ,  432.5252  ,  327.75058 ,  490.80524 ],']
+:x: | 1. FasterRCNN-10 | 160M | 4 | 10 | :ok: | :ok: | ['Not equal to tolerance rtol=0.001, atol=0.001', '', '(shapes (80, 4), (77, 4) mismatch)', ' x: array([[ 588.1974 ,  206.06781,  743.93445,  259.08737],', '       [ 273.3301 ,  432.5252 ,  327.75058,  490.80524],']
 
 ### 28. fcn
 vision/object_detection_segmentation/fcn
